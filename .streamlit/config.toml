@@ -11,3 +11,5 @@ enableCORS = false
 enableXsrfProtection = true
 maxUploadSize = 50
 
+[client]
+showErrorDetails = true

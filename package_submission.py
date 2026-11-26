@@ -14,6 +14,7 @@ def package_project(output_zip="DIP_Traffic_Sign_Project_Submission.zip"):
         "run_cli_benchmark.py",
         "requirements.txt",
         "packages.txt",
+        ".python-version",
         "README.md"
     ]
     
