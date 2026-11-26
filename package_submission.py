@@ -2,32 +2,30 @@ import os
 import zipfile
 
 def package_project(output_zip="DIP_Traffic_Sign_Project_Submission.zip"):
-    print(f"Creating full project submission package: {output_zip}...")
+    print(f"Creating clean, professional project submission package: {output_zip}...")
     
+    # Only the final required deliverables:
     include_files = [
         "app.py",
-        "run_cli_benchmark.py",
-        "generate_samples.py",
-        "generate_video.py",
-        "generate_report_visuals.py",
-        "generate_all_screenshots.py",
-        "generate_presentation_pptx.py",
-        "generate_gamma_deck.py",
-        "Gamma_Presentation_Outline.md",
-        "benchmark_results.csv",
         "Project_Report.docx",
-        "Project_Report.md",
-        "Presentation_Guide.md",
         "Presentation_Slides.pptx",
+        "Presentation_Guide.md",
+        "benchmark_results.csv",
+        "run_cli_benchmark.py",
+        "requirements.txt",
+        "packages.txt",
         "README.md"
     ]
     
     include_dirs = [
         "pipeline",
         "sample_data",
-        "screenshots",
-        "report_assets"
+        "screenshots"
     ]
+    
+    # Remove existing zip if present
+    if os.path.exists(output_zip):
+        os.remove(output_zip)
     
     with zipfile.ZipFile(output_zip, 'w', zipfile.ZIP_DEFLATED) as zipf:
         # Add root files
@@ -41,15 +39,14 @@ def package_project(output_zip="DIP_Traffic_Sign_Project_Submission.zip"):
             if os.path.exists(d):
                 for root, _, files in os.walk(d):
                     for file in files:
-                        if not file.endswith('.pyc'):
+                        if not file.endswith('.pyc') and not '__pycache__' in root:
                             file_path = os.path.join(root, file)
                             arcname = os.path.relpath(file_path, ".")
                             zipf.write(file_path, arcname=arcname)
                 print(f"  + Added directory: {d}/")
 
     size_mb = os.path.getsize(output_zip) / (1024 * 1024)
-    print(f"\n[✓] Submission package successfully generated: {output_zip} ({size_mb:.2f} MB)")
+    print(f"\n[✓] Clean submission package successfully generated: {output_zip} ({size_mb:.2f} MB)")
 
 if __name__ == "__main__":
     package_project()
-
