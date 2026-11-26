@@ -10,21 +10,21 @@
 
 | Slide | Topic | Suggested Speaker | Target Time | Cumulative Time |
 | :---: | :--- | :--- | :---: | :---: |
-| **Slide 1** | Title, Team Introductions & Project Overview | Speaker 1 | 0:45 min | 0:45 |
-| **Slide 2** | Real-World Problem, Motivation & Objectives | Speaker 1 | 1:15 min | 2:00 |
-| **Slide 3** | Color Space Processing: RGB vs HSV Formulation | Speaker 2 | 1:15 min | 3:15 |
-| **Slide 4** | Morphology, Edge Operators & Edge Density Calibration | Speaker 2 | 1:15 min | 4:30 |
-| **Slide 5** | **Overcoming False Detections: Geometric Filtering & NMS** | Speaker 3 | 1:15 min | 5:45 |
-| **Slide 6** | System Architecture & Template Matching OCR | Speaker 3 | 0:45 min | 6:30 |
-| **Slide 7** | **Live Application Demonstration** (Streamlit GUI & Video) | Speaker 1 / All | 1:45 min | 8:15 |
-| **Slide 8** | Quantitative Results & Benchmark (95.66% mIoU, Zero False Positives) | Speaker 4 / 3 | 1:00 min | 9:15 |
-| **Slide 9** | Limitations, Edge Cases & Future Scope | Speaker 4 | 0:45 min | 10:00 |
-| **Slide 10** | Conclusion, References & Viva Q&A | All Members | 0:45 min | 10:45 |
+| **Slide 1** | Title, Team Introductions & Project Overview | **Piyush Shahi** | 0:45 min | 0:45 |
+| **Slide 2** | Real-World Problem, Motivation & Objectives | **Piyush Shahi** | 1:15 min | 2:00 |
+| **Slide 3** | Color Space Processing: RGB vs HSV Formulation | **Nandini Mishra** | 1:15 min | 3:15 |
+| **Slide 4** | Morphology, Edge Operators & Edge Density Calibration | **Keshavi Garg** | 1:15 min | 4:30 |
+| **Slide 5** | **Overcoming False Detections: Geometric Filtering & NMS** | **Nitish Kumar** | 1:15 min | 5:45 |
+| **Slide 6** | System Architecture & Template Matching OCR | **Nitish Kumar / Piyush** | 0:45 min | 6:30 |
+| **Slide 7** | **Live Application Demonstration** (Streamlit GUI & Video) | **All (Lead: Piyush)** | 1:45 min | 8:15 |
+| **Slide 8** | Quantitative Results & Benchmark (95.66% mIoU, Zero False Positives) | **Vishnu** | 1:00 min | 9:15 |
+| **Slide 9** | Limitations, Edge Cases & Future Scope | **Vishnu / All** | 0:45 min | 10:00 |
+| **Slide 10** | Conclusion, References & Viva Q&A | **All Members** | 0:45 min | 10:45 |
 
 ---
 
 ## 📽️ Key Highlight: Overcoming False Detections (Slide 5)
-- **Spoken Script (Speaker 3):**
+- **Spoken Script (Nitish Kumar):**
   > "A major failure mode in classical digital image processing is false detections. In our initial naive baseline, color thresholding flagged 15+ candidate regions—mistaking small leaves, roadside pebbles, and lane markers for traffic signs, and producing duplicate boxes around inner and outer borders. 
   > To solve this, we implemented five robust DIP enhancements:
   > 1. Minimum area threshold of 600 pixels to eliminate tiny noise specks.
@@ -37,7 +37,7 @@
 ---
 
 ## 🌈 Key Highlight: HSV Color Space Analysis & 2D Chromaticity Plot (Slide 3)
-- **Spoken Script (Speaker 2):**
+- **Spoken Script (Nandini Mishra):**
   > "In digital image processing, RGB is flawed for segmentation because illumination fluctuations shift all three color vectors simultaneously. In contrast, HSV separates color information (Hue) from intensity (Value).
   > On our 2D Chromaticity Scatter Plot (Tab 3 in the live demo), we demonstrate how traffic sign pixels form discrete, isolated clusters in the Hue-Saturation plane when extracted strictly from the segmentation masks:
   > - Red Band 1 is clustered at H in [0, 10]

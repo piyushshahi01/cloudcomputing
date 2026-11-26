@@ -214,8 +214,24 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # ==========================================
-# SIDEBAR CONTROLS
+# SIDEBAR CONTROLS & TEAM CREDITS
 # ==========================================
+st.sidebar.markdown("""
+<div style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 12px; padding: 14px 16px; margin-bottom: 16px;">
+    <div style="font-size: 0.9rem; font-weight: 800; color: #F8FAFC; letter-spacing: -0.01em; margin-bottom: 6px;">👥 Project Research Team</div>
+    <div style="font-size: 0.78rem; color: #94A3B8; line-height: 1.5;">
+        • <b style="color:#60A5FA;">Piyush Shahi</b> (Lead Developer)<br>
+        • <b style="color:#F8FAFC;">Nandini Mishra</b> (Color Space Processing)<br>
+        • <b style="color:#F8FAFC;">Keshavi Garg</b> (Morphology & Edge Analysis)<br>
+        • <b style="color:#F8FAFC;">Nitish Kumar</b> (Geometric Shape Detection)<br>
+        • <b style="color:#F8FAFC;">Vishnu</b> (Evaluation & Video Tracking)
+    </div>
+    <div style="margin-top: 8px; font-size: 0.70rem; color: #38BDF8; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">
+        DIP Capstone • CSE Dept
+    </div>
+</div>
+""", unsafe_allow_html=True)
+
 st.sidebar.header("🕹️ Vision Pipeline Controls")
 
 input_mode = st.sidebar.radio(

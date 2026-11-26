@@ -58,3 +58,13 @@ Open your browser at `http://localhost:8501`. Check the new tab **"🎯 False Po
 ```powershell
 python run_cli_benchmark.py
 ```
+
+---
+
+## 👥 Project Research Team (DIP Capstone)
+
+* **Piyush Shahi** — Lead Developer, System Architecture & Streamlit Dashboard
+* **Nandini Mishra** — HSV Color Modeling, Dual-Interval Red Calibration & 2D Chromaticity Analysis
+* **Keshavi Garg** — Mathematical Morphology, Spatial Edge Detectors & Hole Filling
+* **Nitish Kumar** — Geometric Filtering, Douglas-Peucker Polygon Approximation & NMS
+* **Vishnu** — Template Matching OCR, Video Frame Tracking & Quantitative Benchmarking

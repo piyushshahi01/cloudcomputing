@@ -9,10 +9,11 @@ A Real-World Digital Image Processing (DIP) Application for Autonomous Driving a
 **Platform:** Python • OpenCV • Streamlit • NumPy  
 
 ### Team Members & Contributions
-* **Member 1:** Problem Formulation, Project Report & Streamlit Architecture
-* **Member 2:** HSV Color Space Modeling, Dual-Interval Red Calibration & 2D Chromaticity Plotting
-* **Member 3:** Morphological Pipeline, Gradient Edge Operators (Sobel, Canny, Laplacian) & Hole Filling
-* **Member 4:** Geometric Filtering, Douglas-Peucker Polygon Approximation, NMS & Quantitative Evaluation
+* **Piyush Shahi (Lead):** Problem Formulation, Project Report & Streamlit Architecture
+* **Nandini Mishra:** HSV Color Space Modeling, Dual-Interval Red Calibration & 2D Chromaticity Plotting
+* **Keshavi Garg:** Morphological Pipeline, Gradient Edge Operators (Sobel, Canny, Laplacian) & Hole Filling
+* **Nitish Kumar:** Geometric Filtering, Douglas-Peucker Polygon Approximation & NMS Bounding Box Merging
+* **Vishnu:** Normalized Cross-Correlation Template Matching, Multi-Condition Dataset & Quantitative Evaluation
 
 ---
 
@@ -142,3 +143,4 @@ A Real-World Digital Image Processing (DIP) Application for Autonomous Driving a
 * Proved that rigorous geometric filtering (solidity, aspect ratio, Douglas-Peucker) and Non-Maximum Suppression eliminate classical color thresholding false alarms completely.
 * Achieved **100% precision**, **95.66% mean IoU**, and **117 FPS real-time throughput** on standard consumer hardware.
 * **Deliverables Completed:** Full Streamlit Cloud Web Application, 13-Chapter Academic Report, 10-Slide Presentation Deck, and Open-Source Codebase.
+

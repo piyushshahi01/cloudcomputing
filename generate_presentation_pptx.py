@@ -67,10 +67,10 @@ def create_presentation(output_path="Presentation_Slides.pptx"):
     p1_sub.font.color.rgb = ACCENT_BLUE
 
     # Team Info Box
-    meta_box = s1.shapes.add_textbox(Inches(1.0), Inches(4.5), Inches(11.3), Inches(2.0))
+    meta_box = s1.shapes.add_textbox(Inches(1.0), Inches(4.3), Inches(11.3), Inches(2.2))
     tf_meta = meta_box.text_frame
     p_meta = tf_meta.paragraphs[0]
-    p_meta.text = "Team Members: [Member 1, Member 2, Member 3, Member 4]\nCourse: Digital Image Processing | Target Duration: 8–10 Minutes\nPerformance: 95.7% Mean IoU | Zero False Detections | ~117 FPS Real-Time CPU"
+    p_meta.text = "Team Members: Piyush Shahi, Nandini Mishra, Keshavi Garg, Nitish Kumar, Vishnu\nCourse: Digital Image Processing (DIP) | Target Duration: 8–10 Minutes\nPerformance: 95.7% Mean IoU | Zero False Detections | ~117 FPS Real-Time CPU"
     p_meta.font.size = Pt(14)
     p_meta.font.color.rgb = TEXT_MUTED
 
@@ -79,7 +79,7 @@ def create_presentation(output_path="Presentation_Slides.pptx"):
     # -------------------------------------------------------------
     s2 = prs.slides.add_slide(blank_layout)
     set_slide_background(s2)
-    add_header(s2, "1. Real-World Motivation & Problem Statement", "SPEAKER 1 | 0:45 - 2:00 MIN")
+    add_header(s2, "1. Real-World Motivation & Problem Statement", "PIYUSH SHAHI | 0:45 - 2:00 MIN")
 
     box2 = s2.shapes.add_textbox(Inches(0.8), Inches(1.8), Inches(11.7), Inches(5.0))
     tf2 = box2.text_frame
@@ -107,7 +107,7 @@ def create_presentation(output_path="Presentation_Slides.pptx"):
     # -------------------------------------------------------------
     s3 = prs.slides.add_slide(blank_layout)
     set_slide_background(s3)
-    add_header(s3, "2. Color Processing & 2D Chromaticity Analysis", "SPEAKER 2 | 2:00 - 3:15 MIN")
+    add_header(s3, "2. Color Processing & 2D Chromaticity Analysis", "NANDINI MISHRA | 2:00 - 3:15 MIN")
 
     box3 = s3.shapes.add_textbox(Inches(0.8), Inches(1.8), Inches(11.7), Inches(5.0))
     tf3 = box3.text_frame
@@ -136,7 +136,7 @@ def create_presentation(output_path="Presentation_Slides.pptx"):
     # -------------------------------------------------------------
     s4 = prs.slides.add_slide(blank_layout)
     set_slide_background(s4)
-    add_header(s4, "3. Mathematical Morphology & Spatial Edge Operators", "SPEAKER 2 | 3:15 - 4:30 MIN")
+    add_header(s4, "3. Mathematical Morphology & Spatial Edge Operators", "KESHAVI GARG | 3:15 - 4:30 MIN")
 
     box4 = s4.shapes.add_textbox(Inches(0.8), Inches(1.8), Inches(11.7), Inches(5.0))
     tf4 = box4.text_frame
@@ -165,7 +165,7 @@ def create_presentation(output_path="Presentation_Slides.pptx"):
     # -------------------------------------------------------------
     s5 = prs.slides.add_slide(blank_layout)
     set_slide_background(s5)
-    add_header(s5, "4. Overcoming False Detections: Geometric Filtering & NMS", "SPEAKER 3 | 4:30 - 5:45 MIN")
+    add_header(s5, "4. Overcoming False Detections: Geometric Filtering & NMS", "NITISH KUMAR | 4:30 - 5:45 MIN")
 
     box5 = s5.shapes.add_textbox(Inches(0.8), Inches(1.8), Inches(11.7), Inches(5.0))
     tf5 = box5.text_frame
@@ -192,7 +192,7 @@ def create_presentation(output_path="Presentation_Slides.pptx"):
     # -------------------------------------------------------------
     s6 = prs.slides.add_slide(blank_layout)
     set_slide_background(s6)
-    add_header(s6, "5. System Architecture & Template Matching OCR", "SPEAKER 3 | 5:45 - 6:30 MIN")
+    add_header(s6, "5. System Architecture & Template Matching OCR", "NITISH KUMAR & PIYUSH SHAHI | 5:45 - 6:30 MIN")
 
     box6 = s6.shapes.add_textbox(Inches(0.8), Inches(1.8), Inches(11.7), Inches(5.0))
     tf6 = box6.text_frame
@@ -220,7 +220,7 @@ def create_presentation(output_path="Presentation_Slides.pptx"):
     # -------------------------------------------------------------
     s7 = prs.slides.add_slide(blank_layout)
     set_slide_background(s7)
-    add_header(s7, "6. Live Application & ADAS HUD Demonstration", "ALL SPEAKERS | 6:30 - 8:15 MIN")
+    add_header(s7, "6. Live Application & ADAS HUD Demonstration", "ALL SPEAKERS (LEAD: PIYUSH SHAHI) | 6:30 - 8:15 MIN")
 
     box7 = s7.shapes.add_textbox(Inches(0.8), Inches(1.8), Inches(11.7), Inches(5.0))
     tf7 = box7.text_frame
@@ -249,7 +249,7 @@ def create_presentation(output_path="Presentation_Slides.pptx"):
     # -------------------------------------------------------------
     s8 = prs.slides.add_slide(blank_layout)
     set_slide_background(s8)
-    add_header(s8, "7. Quantitative Benchmark & Performance Evaluation", "SPEAKER 4 | 8:15 - 9:15 MIN")
+    add_header(s8, "7. Quantitative Benchmark & Performance Evaluation", "VISHNU | 8:15 - 9:15 MIN")
 
     box8 = s8.shapes.add_textbox(Inches(0.8), Inches(1.8), Inches(11.7), Inches(5.0))
     tf8 = box8.text_frame
@@ -278,7 +278,7 @@ def create_presentation(output_path="Presentation_Slides.pptx"):
     # -------------------------------------------------------------
     s9 = prs.slides.add_slide(blank_layout)
     set_slide_background(s9)
-    add_header(s9, "8. Limitations, Challenges & Future Scope", "SPEAKER 4 | 9:15 - 10:00 MIN")
+    add_header(s9, "8. Limitations, Challenges & Future Scope", "VISHNU & ALL | 9:15 - 10:00 MIN")
 
     box9 = s9.shapes.add_textbox(Inches(0.8), Inches(1.8), Inches(11.7), Inches(5.0))
     tf9 = box9.text_frame

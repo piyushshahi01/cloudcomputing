@@ -5,10 +5,11 @@
 **Course Title:** Digital Image Processing (DIP)  
 **Project Category:** Real-World Problem Solution  
 **Team Members:**  
-1. *Member 1 (Lead Developer & Image Processing Pipeline)* — [Roll Number / Student ID]
-2. *Member 2 (Geometric Shape Detection & Algorithm Optimization)* — [Roll Number / Student ID]
-3. *Member 3 (Quantitative Evaluation, UI & Benchmark Integration)* — [Roll Number / Student ID]
-4. *Member 4 (Literature Review & Documentation)* — [Roll Number / Student ID]
+1. *Piyush Shahi* (Lead Developer & System Architecture) — [Roll Number / Student ID]  
+2. *Nandini Mishra* (HSV Color Modeling & Chromaticity Analysis) — [Roll Number / Student ID]  
+3. *Keshavi Garg* (Morphological Filtering & Edge Detection Pipeline) — [Roll Number / Student ID]  
+4. *Nitish Kumar* (Geometric Shape Detection & Polygon Approximation) — [Roll Number / Student ID]  
+5. *Vishnu* (Quantitative Evaluation, Video Tracking & Benchmarks) — [Roll Number / Student ID]
 **Date:** November 2026  
 **Institution:** Department of Computer Science & Engineering  
 

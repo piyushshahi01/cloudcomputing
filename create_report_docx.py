@@ -69,7 +69,7 @@ def build_docx_report():
         ("Course / Subject:", "Digital Image Processing (DIP)"),
         ("Project Domain:", "Computer Vision & Advanced Driver Assistance Systems (ADAS)"),
         ("Technologies:", "Python 3.14, OpenCV 5.0, Streamlit, NumPy, Matplotlib"),
-        ("Team Members:", "Piyush [Lead Developer], Member 2, Member 3, Member 4"),
+        ("Team Members:", "Piyush Shahi [Lead], Nandini Mishra, Keshavi Garg, Nitish Kumar, Vishnu"),
         ("Submission Date:", "November 2026 • CSE Department")
     ]
     for i, (label, val) in enumerate(meta_data):
