@@ -15,6 +15,7 @@ def package_project(output_zip="DIP_Traffic_Sign_Project_Submission.zip"):
         "generate_gamma_deck.py",
         "Gamma_Presentation_Outline.md",
         "benchmark_results.csv",
+        "Project_Report.docx",
         "Project_Report.md",
         "Presentation_Guide.md",
         "Presentation_Slides.pptx",
