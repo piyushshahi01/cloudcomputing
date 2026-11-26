@@ -2,7 +2,9 @@
 ## Project: Design and Development of a Smart Traffic Sign Detection & Segmentation System
 **Course:** Digital Image Processing (DIP)  
 **Target Duration:** 8 to 10 Minutes (Strict Academic Timing)  
-**Team Structure:** 3 to 5 Students  
+**Team Structure:** 5 Students (Piyush Shahi, Nandini Mishra, Keshavi Garg, Nitish Kumar, Vishnu)  
+**Live Application URL:** https://smart-traffic-sign-dip.streamlit.app  
+**GitHub Source Code:** https://github.com/piyushshahi01/cloudcomputing  
 
 ---
 

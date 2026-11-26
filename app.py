@@ -226,7 +226,10 @@ st.sidebar.markdown("""
         • <b style="color:#F8FAFC;">Nitish Kumar</b> (Geometric Shape Detection)<br>
         • <b style="color:#F8FAFC;">Vishnu</b> (Evaluation & Video Tracking)
     </div>
-    <div style="margin-top: 8px; font-size: 0.70rem; color: #38BDF8; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">
+    <div style="margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.72rem;">
+        <a href="https://github.com/piyushshahi01/cloudcomputing" target="_blank" style="color: #60A5FA; text-decoration: none; font-weight: 600;">💻 View GitHub Source Code ↗</a>
+    </div>
+    <div style="margin-top: 6px; font-size: 0.70rem; color: #38BDF8; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">
         DIP Capstone • CSE Dept
     </div>
 </div>

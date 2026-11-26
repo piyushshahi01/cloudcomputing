@@ -5,6 +5,15 @@
 [![OpenCV](https://img.shields.io/badge/OpenCV-5.0+-green.svg)](https://opencv.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.67+-red.svg)](https://streamlit.io/)
 
+---
+
+### 🌐 Official Deployment & Source Code Links
+* 🚀 **Live Web Application (Streamlit Cloud):** [https://smart-traffic-sign-dip.streamlit.app](https://smart-traffic-sign-dip.streamlit.app)
+* 💻 **Complete Source Code Repository (GitHub):** [https://github.com/piyushshahi01/cloudcomputing](https://github.com/piyushshahi01/cloudcomputing)
+* 📦 **Direct Submission Package:** [DIP_Traffic_Sign_Project_Submission.zip](DIP_Traffic_Sign_Project_Submission.zip)
+
+---
+
 A complete, high-precision Digital Image Processing system designed to detect, segment, and classify road traffic signs using deterministic syllabus DIP techniques with **Zero False Positives**, **Non-Maximum Suppression (NMS)**, and **Template Matching OCR**.
 
 ---
